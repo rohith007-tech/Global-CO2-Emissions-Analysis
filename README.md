@@ -2,8 +2,6 @@
 
 Analysis of global CO2 emissions using SQL for data cleaning/querying and Power BI for visualization.
 
-## [View Dashboard](https://app.powerbi.com/reportEmbed?reportId=e4a54f5a-7b0d-4125-af48-fac183834e01&autoAuth=true&ctid=6232b055-76b9-4c13-9b88-b562ae7db6fb)
-
 ## What I did
 - Cleaned and structured raw CSV data in SQL (renamed tables/columns, validated null values, split data into normalized tables by category)
 - Wrote queries using aggregation (MIN, MAX, SUM), CTEs, and JOINs to calculate year-over-year emission changes per country
